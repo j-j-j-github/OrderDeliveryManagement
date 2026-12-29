@@ -1,0 +1,46 @@
+# .NET build & restore outputs
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Secrets & local environment files
+.env
+.env.*
+secrets.json
+appsettings.*.local.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDEs / editors
+.vs/
+.vscode/
+.idea/
+
+# Stray local tool directories
+/.local/
+/Library/
+
+# Frontend (future)
+node_modules/
+dist/
+.vite/
+
+# Android (future)
+.gradle/
+local.properties
+*.keystore
+*.jks
