@@ -34,10 +34,17 @@ appsettings.*.local.json
 /.local/
 /Library/
 
-# Frontend (future)
+# Frontend (Angular / future)
 node_modules/
 dist/
+.angular/
 .vite/
+npm-debug.log*
+
+# PostgreSQL local backups & logs
+*.dump
+*.bak
+*.log
 
 # Android (future)
 .gradle/
